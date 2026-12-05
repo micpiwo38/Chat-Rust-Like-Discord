@@ -1,6 +1,6 @@
 //L'état de l'application (state.rs) : salons, messages, buffer de saisie, zone active (Input ou Channels), scroll.
 //Carte de Hachage => résistance contre les attaques de HashDoS
-use std::collections::{HashMap};
+use std::collections::{HashMap, HashSet};
 use ratatui::layout::Rect;
 
 //Login
@@ -34,6 +34,7 @@ pub struct AppState{
     pub channels_area: Rect, //Zone panneau gauche => les salons
     pub input_area: Rect, //Zone panneau droite => chat
     pub users: Vec<(String, bool)>, // Nom utilisateur + status (est en ligne ou non)
+    pub unread: HashMap<String, usize>, //Des messages non lus dans un salon inactif
 }
 
 //Implementation de l'etat de l'application
@@ -44,10 +45,13 @@ impl AppState{
         let channels = vec!["general".to_string(), "video games".to_string(), "test".to_string()];
         //Table de hachage des messages
         let mut messages = HashMap::new();
+        //Message non lu
+        let mut unread = HashMap::new();
         //Boucle de parcours des messages
         for channel in &channels{
             //Inserer les messages dans la table de Hash
             messages.insert(channel.clone(), Vec::new());
+            unread.insert(channel.clone(), 0);
         }
         Self{
             username, //Nom utilisateur
@@ -63,6 +67,7 @@ impl AppState{
             channels_area: Rect::default(), //Zone du panneau de gauche les salons
             input_area: Rect::default(), //Zone du panneau de droite du chat
             users: Vec::new(),
+            unread,
         }
     }
 
@@ -109,8 +114,10 @@ impl AppState{
         //Check le scroll des salons
         if is_active{
             self.scroll_offset = 0; //Met en bas du scroll
+            self.unread.insert(channel, 0); //Aucun message en attente sur un salon non actif
         }else{
-            // ici tu pourras incrémenter le compteur unread du salon
+            let count = self.unread.entry(channel).or_insert(0);
+            *count += 1;
         }
     }
 
@@ -118,8 +125,10 @@ impl AppState{
     pub fn select_channel(&mut self, index: usize){
         //Si l'index est > au nombre de salon
         if index < self.channels.len(){
-            self.current_channel = index;
+            self.current_channel = index; //Index du salon
             self.scroll_offset = 0; //Met en bas
+            let ch_name = self.channels[index].clone(); //Nom du salon
+            self.unread.insert(ch_name, 0); //Inserer les messages en attente
         }
     }
 }

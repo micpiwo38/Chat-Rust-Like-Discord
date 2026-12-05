@@ -14,13 +14,15 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="53f85f0f-8aae-4380-9dea-5542d4cbe3c2" name="Changes" comment="ajout du status =&gt; truc est arrivé et toto a quitter le chat etc...">
+    <list default="true" id="53f85f0f-8aae-4380-9dea-5542d4cbe3c2" name="Changes" comment="ajout du status =&gt; on line puce verte et quitter puce rouge magnifique">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/client/src/state.rs" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/state.rs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/client/src/ui.rs" beforeDir="false" afterPath="$PROJECT_DIR$/client/src/ui.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server/src/main.rs" beforeDir="false" afterPath="$PROJECT_DIR$/server/src/main.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/debug/build/chat_rust/22fd9521e5a6cb04/fingerprint/output-bin-chat_rust" beforeDir="false" afterPath="$PROJECT_DIR$/target/debug/build/chat_rust/22fd9521e5a6cb04/fingerprint/output-bin-chat_rust" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/debug/build/chat_rust/22fd9521e5a6cb04/out/chat_rust.exe" beforeDir="false" afterPath="$PROJECT_DIR$/target/debug/build/chat_rust/22fd9521e5a6cb04/out/chat_rust.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/debug/build/chat_rust/22fd9521e5a6cb04/out/chat_rust.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/target/debug/build/chat_rust/22fd9521e5a6cb04/out/chat_rust.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/debug/build/chat_rust/84fb5e6a5f1de60a/fingerprint/output-test-bin-chat_rust" beforeDir="false" afterPath="$PROJECT_DIR$/target/debug/build/chat_rust/84fb5e6a5f1de60a/fingerprint/output-test-bin-chat_rust" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/debug/build/chat_rust/e131fe9a8fd9274f/fingerprint/output-bin-chat_rust" beforeDir="false" afterPath="$PROJECT_DIR$/target/debug/build/chat_rust/e131fe9a8fd9274f/fingerprint/output-bin-chat_rust" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/debug/chat_rust.exe" beforeDir="false" afterPath="$PROJECT_DIR$/target/debug/chat_rust.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/debug/chat_rust.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/target/debug/chat_rust.pdb" afterDir="false" />
     </list>
@@ -50,61 +52,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000019133762421" />
-      <entry key="S60" value="1.0071414748851446" />
-      <entry key="M2" value="1.4812450985211214" />
-      <entry key="M5" value="10.585755717716017" />
-      <entry key="M10" value="44.858504328726134" />
-      <entry key="M15" value="84.65522374334003" />
-      <entry key="M30" value="200.74425171132464" />
-      <entry key="H1" value="458.39309251357486" />
-      <entry key="H2" value="975.2307296583502" />
-      <entry key="H4" value="1671.6390737583306" />
-      <entry key="D1" value="2903.8530592137818" />
-      <entry key="W1" value="3223.50092405603" />
+      <entry key="MS100" value="1.2722969676064466" />
+      <entry key="MS500" value="3.410608312241817" />
+      <entry key="S2" value="5.790624432133785" />
+      <entry key="S5" value="8.598723307121954" />
+      <entry key="S10" value="12.14734396056735" />
+      <entry key="S30" value="17.158348890297166" />
+      <entry key="S60" value="19.982444080313797" />
+      <entry key="M2" value="25.187240907408246" />
+      <entry key="M5" value="37.03311337320222" />
+      <entry key="M10" value="60.09980672602372" />
+      <entry key="M15" value="90.22146760853607" />
+      <entry key="M30" value="194.32747164769782" />
+      <entry key="H1" value="432.2210847258302" />
+      <entry key="H2" value="935.1697259985074" />
+      <entry key="H4" value="1668.4167524016948" />
+      <entry key="D1" value="3070.9753640095387" />
+      <entry key="W1" value="3451.0386340105233" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="6.323732655864501E-101" />
-      <entry key="S5" value="8.496749439479479E-41" />
-      <entry key="S10" value="1.1113337076032087E-20" />
-      <entry key="S30" value="5.390169294118388E-7" />
-      <entry key="S60" value="0.00196274637081672" />
-      <entry key="M2" value="0.1367996186087838" />
-      <entry key="M5" value="2.7161370744570905" />
-      <entry key="M10" value="11.196800358620871" />
-      <entry key="M15" value="19.79275716482932" />
-      <entry key="M30" value="39.72814744235937" />
-      <entry key="H1" value="73.63396225413858" />
-      <entry key="H2" value="139.13250282519664" />
-      <entry key="H4" value="229.30071627798233" />
-      <entry key="D1" value="391.18921235230766" />
-      <entry key="W1" value="433.4012660795811" />
+      <entry key="MS500" value="2.070059663844439E-88" />
+      <entry key="S2" value="1.1994874703238186E-22" />
+      <entry key="S5" value="1.7045133110726289E-9" />
+      <entry key="S10" value="4.137741668408914E-5" />
+      <entry key="S30" value="0.04061425121846809" />
+      <entry key="S60" value="0.34642116787173566" />
+      <entry key="M2" value="1.5198404087700437" />
+      <entry key="M5" value="4.659191862711913" />
+      <entry key="M10" value="8.747243482038813" />
+      <entry key="M15" value="13.493736329491897" />
+      <entry key="M30" value="30.115191782795467" />
+      <entry key="H1" value="64.0650423482747" />
+      <entry key="H2" value="130.36522111151703" />
+      <entry key="H4" value="226.52640641738537" />
+      <entry key="D1" value="411.57759613407745" />
+      <entry key="W1" value="461.8703131966417" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="9.69575237812053E-9" />
-      <entry key="MS500" value="0.024964122389035875" />
-      <entry key="S2" value="0.39749262547448705" />
-      <entry key="S5" value="0.691403590148415" />
-      <entry key="S10" value="0.831506819063088" />
-      <entry key="S30" value="0.9403504101892979" />
-      <entry key="S60" value="0.9787518907632038" />
-      <entry key="M2" value="1.6004676110364566" />
-      <entry key="M5" value="13.276669794811315" />
-      <entry key="M10" value="56.01212185214517" />
-      <entry key="M15" value="104.39831677943297" />
-      <entry key="M30" value="240.42249160002294" />
-      <entry key="H1" value="531.9793915668585" />
-      <entry key="H2" value="1114.3168436173921" />
-      <entry key="H4" value="1900.9010586045617" />
-      <entry key="D1" value="3295.031193525501" />
-      <entry key="W1" value="3656.900436025401" />
+      <entry key="MS100" value="1.2246879237906665" />
+      <entry key="MS500" value="3.3872302822407967" />
+      <entry key="S2" value="5.781339651556543" />
+      <entry key="S5" value="8.593177414323526" />
+      <entry key="S10" value="12.14339122933604" />
+      <entry key="S30" value="17.193032879096247" />
+      <entry key="S60" value="20.307047864716715" />
+      <entry key="M2" value="26.659561147610255" />
+      <entry key="M5" value="41.63813240670615" />
+      <entry key="M10" value="68.80215677990594" />
+      <entry key="M15" value="103.67358898618839" />
+      <entry key="M30" value="224.4018497907774" />
+      <entry key="H1" value="496.2441205354276" />
+      <entry key="H2" value="1065.4916901441484" />
+      <entry key="H4" value="1894.9051384608583" />
+      <entry key="D1" value="3482.541362596286" />
+      <entry key="W1" value="3912.90708652523" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -181,6 +183,7 @@
     <MESSAGE value="Ajout du scroll souris en de depassement de la fenetre du chat" />
     <MESSAGE value="ajout du clic pour selectionner un salon et switcher de panneau (chat - salon et reciproquement)" />
     <MESSAGE value="ajout du status =&gt; truc est arrivé et toto a quitter le chat etc..." />
-    <option name="LAST_COMMIT_MESSAGE" value="ajout du status =&gt; truc est arrivé et toto a quitter le chat etc..." />
+    <MESSAGE value="ajout du status =&gt; on line puce verte et quitter puce rouge magnifique" />
+    <option name="LAST_COMMIT_MESSAGE" value="ajout du status =&gt; on line puce verte et quitter puce rouge magnifique" />
   </component>
 </project>

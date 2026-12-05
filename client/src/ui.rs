@@ -80,22 +80,41 @@ pub fn draw_chat(frame: &mut Frame, state: &mut AppState) {
         .iter()
         .enumerate()
         .map(|(channel_index, channel)| {
-            let prefix = if channel_index == state.current_channel {
+            let is_current = channel_index == state.current_channel;
+            let unread_count = if is_current {
+                0
+            }else{
+                state.unread.get(channel).copied().unwrap_or(0)
+            };
+            let prefix = if is_current{
                 "> #"
             } else {
                 " #"
             };
-            let style = if channel_index == state.current_channel {
+            let style = if is_current {
                 Style::default()
                     .fg(Color::LightGreen)
+                    .add_modifier(Modifier::BOLD)
+            }else if unread_count > 0 {
+                Style::default()
+                    .fg(Color::LightYellow)
                     .add_modifier(Modifier::BOLD)
             } else {
                 Style::default()
             };
-            ListItem::new(Line::from(Span::styled(
-                format!("{prefix}{channel}"),
-                style,
-            )))
+
+            let mut spans = vec![Span::styled(format!("{prefix}{channel}"), style)];
+
+            if unread_count > 0 {
+                spans.push(Span::styled(
+                    format!(" ({unread_count})"),
+                    Style::default()
+                        .fg(Color::LightYellow)
+                        .add_modifier(Modifier::BOLD),
+                ));
+            }
+
+            ListItem::new(Line::from(spans))
         })
         .collect();
     //Bordure des salons
